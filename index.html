@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎉 Obrigado pela sua compra!</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #0a0f1f, #1a2038);
+      color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+      padding: 50px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #007bff, #00c6ff, #25d366);
+    }
+
+    .logo {
+      width: 150px;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+      animation: pop 1.4s ease;
+    }
+
+    h1 {
+      color: #ffd700;
+      margin-bottom: 15px;
+      font-size: 32px;
+      font-weight: 700;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .subtitle {
+      color: #ddd;
+      font-size: 18px;
+      margin-bottom: 30px;
+      font-weight: 400;
+    }
+
+    .steps-section {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 30px;
+      margin: 30px 0;
+      border-left: 5px solid #ffd700;
+    }
+
+    ol {
+      text-align: left;
+      margin-top: 20px;
+      padding-left: 0;
+      counter-reset: step-counter;
+    }
+
+    li {
+      margin-bottom: 15px;
+      font-size: 16px;
+      line-height: 1.6;
+      display: flex;
+      align-items: flex-start;
+      counter-increment: step-counter;
+    }
+
+    li::before {
+      content: counter(step-counter) ".";
+      background: #ffd700;
+      color: #000;
+      font-weight: bold;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 15px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    ul li {
+      list-style-type: disc;
+      margin-bottom: 8px;
+      color: #eee;
+    }
+
+    ul li::before {
+      display: none;
+    }
+
+    a.button {
+      display: inline-block;
+      background: linear-gradient(45deg, #007bff, #00c6ff);
+      color: #fff;
+      padding: 16px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 25px;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 25px rgba(0,123,255,0.4);
+      font-size: 16px;
+    }
+
+    a.button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 35px rgba(0,123,255,0.6);
+    }
+
+    .whatsapp {
+      background: linear-gradient(45deg, #25d366, #1ebe5d);
+      color: white;
+      padding: 14px 28px;
+      border-radius: 50px;
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 25px rgba(37,211,102,0.4);
+      font-size: 16px;
+      margin-top: 20px;
+    }
+
+    .whatsapp:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 35px rgba(37,211,102,0.6);
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #aaa;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 20px;
+    }
+
+    .success-icon {
+      font-size: 60px;
+      color: #28a745;
+      margin-bottom: 20px;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+      animation: pop 1.4s ease;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0.9); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        margin: 10px;
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      .subtitle {
+        font-size: 16px;
+      }
+
+      .steps-section {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="success-icon">✅</div>
+    <img src="https://i.ibb.co/nNgww0hr/logo.png" alt="Zap Financeiro" class="logo">
+    <h1>🎉 Parabéns pela sua compra!</h1>
+    <p class="subtitle">Olá! 👋 Ficamos muito felizes em saber que você finalizou sua compra com sucesso.</p>
+    <p class="subtitle">Agora siga os passos abaixo para ativar seu acesso:</p>
+
+    <div class="steps-section">
+      <ol>
+        <li>Acesse o site: <br><strong><a href="https://zap-financeiro.chatdoproduto.com" target="_blank" style="color: #fff;">zap-financeiro.chatdoproduto.com</a></strong></li>
+        <li>Faça seu <strong>cadastro rápido</strong>.</li>
+        <li>Depois, adicione seu número de WhatsApp:
+          <ul>
+            <li>Clique em "Adicionar Número"</li>
+            <li>Informe o nome (ex: <em>Contato Principal</em>)</li>
+            <li>Digite seu número no formato <strong>5511999998888</strong></li>
+            <li>Marque como <strong>Ativo</strong> e salve ✅</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <a href="https://zap-financeiro.chatdoproduto.com" target="_blank" class="button">🌐 Fazer Cadastro</a>
+
+    <a href="https://wa.me/5555779124184" target="_blank" class="whatsapp">📲 Falar com o Assistente Financeiro</a>
+
+    <div class="footer">
+      <p>Seu assistente financeiro está pronto para te ajudar com suporte e orientações. 💬💰</p>
+      <p>Equipe Zap Financeiro © 2025</p>
+    </div>
+</html>
